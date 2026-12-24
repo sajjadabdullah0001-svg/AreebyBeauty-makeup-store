@@ -1,0 +1,6 @@
+{
+  "name": "AreebyBeauty",
+  "description": "Independent makeup shop website for AreebyBeauty in pure HTML, CSS, and JavaScript featuring skin tints, lipsticks, cream blush, palettes, shade selection, restock sign-up, and Cash on Delivery checkout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
